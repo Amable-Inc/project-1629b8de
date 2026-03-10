@@ -10,17 +10,17 @@ export default function Home() {
           </button>
         </nav>
 
-        <div className="flex flex-col lg:flex-row items-center gap-12 mb-20">
+        <div className="flex flex-col md:flex-row items-center gap-12 mb-20">
           <div className="flex-1 space-y-6">
-            <h1 className="text-5xl lg:text-6xl font-bold text-amber-900 leading-tight">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-amber-900 leading-tight">
               Hoof-Crafted Hummus,<br />
               Burro-Approved Taste
             </h1>
-            <p className="text-xl text-amber-800 max-w-lg">
+            <p className="text-lg md:text-xl text-amber-800 max-w-lg">
               Made by donkeys, for humans. Our authentic Mediterranean hummus is slow-churned 
               to perfection using traditional recipes passed down through generations of wise donkeys.
             </p>
-            <div className="flex gap-4">
+            <div className="flex flex-col sm:flex-row gap-4">
               <button className="bg-amber-600 hover:bg-amber-700 text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors shadow-lg">
                 Shop Hummus
               </button>
@@ -29,7 +29,7 @@ export default function Home() {
               </button>
             </div>
           </div>
-          <div className="flex-1">
+          <div className="flex-1 w-full">
             <img 
               src="https://images.unsplash.com/photo-1589182337358-2cb63099350c?w=800&q=80" 
               alt="Happy donkey" 
